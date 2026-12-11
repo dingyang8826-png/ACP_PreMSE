@@ -1,0 +1,9 @@
+numpy==2.2.6
+scipy==1.15.3
+biopython==1.86
+scikit-learn==1.7.2
+torch==2.5.1
+transformers==5.8.0
+safetensors==0.7.0
+tokenizers==0.22.2
+huggingface_hub==1.14.0
