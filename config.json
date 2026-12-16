@@ -1,0 +1,35 @@
+{
+  "encoder": "facebook/esm2_t12_35M_UR50D",
+  "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "training": {
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.4,
+    "batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "max_epochs": 80,
+    "patience": 12
+  },
+  "epochs_by_seed": {
+    "42": 17,
+    "43": 11,
+    "44": 11,
+    "45": 18,
+    "46": 11
+  },
+  "similarity": {
+    "matrix": "BLOSUM62",
+    "open_gap_score": -10.0,
+    "extend_gap_score": -0.5,
+    "epsilon": 1e-06,
+    "global_identity_threshold": 0.8,
+    "global_coverage_threshold": 0.8,
+    "tie_rule": "lexicographically sorted sequence pair; first optimal alignment"
+  },
+  "split": {
+    "n_splits": 5,
+    "fallback_n_splits": 3,
+    "random_state": 42,
+    "minimum_class_per_validation_fold": 10
+  }
+}
